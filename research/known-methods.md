@@ -1,7 +1,9 @@
 # Способы переноса из ChatGPT в Claude: что известно
 
 Это точка отсчёта для еженедельной проверки. Всё, что здесь уже есть, «новым» не считается.
-Последнее обновление: 2026-10-23.
+Последнее обновление: 2026-11-30.
+
+За неделю нового нет (проверка 2026-11-30): официальных изменений импорта памяти и экспорта ChatGPT не найдено; ссылки claude.com/import-memory и статьи поддержки Claude открываются (200). Chrome Web Store, google.com/chrome и help.openai.com из окружения недоступны (прокси), не проверены.
 
 ## Официальные способы
 
@@ -30,6 +32,8 @@
 | [crazynomad/free-my-memory](https://github.com/crazynomad/free-my-memory) | 3 / 2026-05-21 | Ручная инструкция с официальным промптом | Совет: включить в ChatGPT все тумблеры памяти и модель Thinking, тогда экспорт в 3+ раза больше (замер автора) |
 | [michelve/import-to-claude](https://github.com/michelve/import-to-claude) | 0 | Ручная инструкция | — |
 | chatgpt-to-claude-mcp (PyPI), gpt-history-mcp, codex-chats-mcp | — | MCP-серверы по экспорту или локальной базе десктопного ChatGPT | Нишевые, частично на неофициальных API |
+| [Memoryport/ctxport](https://github.com/Memoryport/ctxport) | 1 / 2026-11-30 | Локальный перенос чатов и памяти между ChatGPT, Claude, Codex, Gemini; расширение браузера, SQLite, MCP; на выходе `claude-memory-import.txt` для импортёра | Мощно, но через Python и расширение; читает данные сырьём. Следим |
+| oneguo-boop/chatgpt-claude-json-to-markdown | 1 / 2026-11-26 | Браузерный конвертер conversations.json → Markdown | Нишевый |
 | Расширения и сервисы: chatgpt-exporter (userscript), AI Chat Exporter, MemoryPlugin, MemoryLake, Plurality | — | Массовый экспорт или облачная «память» | Риск приватности |
 
 В awesome-списках (awesome-claude-skills, awesome-agent-skills, awesome-claude-code, awesome-mcp-servers) по теме пусто.
