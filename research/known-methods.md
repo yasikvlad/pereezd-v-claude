@@ -1,7 +1,9 @@
 # Способы переноса из ChatGPT в Claude: что известно
 
 Это точка отсчёта для еженедельной проверки. Всё, что здесь уже есть, «новым» не считается.
-Последнее обновление: 2026-10-23.
+Последнее обновление: 2026-12-21.
+
+За неделю нового нет. Проверка 2026-12-21: в changelog Claude после 2026-10-23 про память и импорт ничего нет; страницы claude.com/import-memory и support 12123587 открываются (200); официального импорта истории чатов по-прежнему нет.
 
 ## Официальные способы
 
@@ -31,6 +33,8 @@
 | [michelve/import-to-claude](https://github.com/michelve/import-to-claude) | 0 | Ручная инструкция | — |
 | chatgpt-to-claude-mcp (PyPI), gpt-history-mcp, codex-chats-mcp | — | MCP-серверы по экспорту или локальной базе десктопного ChatGPT | Нишевые, частично на неофициальных API |
 | Расширения и сервисы: chatgpt-exporter (userscript), AI Chat Exporter, MemoryPlugin, MemoryLake, Plurality | — | Массовый экспорт или облачная «память» | Риск приватности |
+
+Новые мелкие проекты (README закрыт для сессии, не оценены): [stoyanovvK/grokbot-exodus](https://github.com/stoyanovvK/grokbot-exodus) (7 звёзд, заявлен перенос памяти, инструкций, GPTs, Gems), [nestdaddy-ai/memorypass](https://github.com/nestdaddy-ai/memorypass), memferry, Athar, Chatmem, foxpack: локальные «хранилища памяти» из экспортов, 0–10 звёзд. Для следующей проверки: открыть README grokbot-exodus.
 
 В awesome-списках (awesome-claude-skills, awesome-agent-skills, awesome-claude-code, awesome-mcp-servers) по теме пусто.
 
